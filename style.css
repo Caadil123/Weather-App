@@ -1,0 +1,89 @@
+*{
+    margin: 0;
+    padding: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    box-sizing: border-box;
+    outline: none;
+}
+body{
+    background: #222;
+}
+.container{
+   width: 90%;
+   max-width: 470px;
+   background: linear-gradient(110deg, rgb(87, 190, 231), rgb(102, 70, 190));
+   margin: 100px auto;
+   border-radius: 10px;
+   padding: 40px 35px;
+}
+.container .search{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    column-gap: 10px;
+}
+.search input{
+    flex: 1;
+    padding: 10px;
+    font-size: 17px;
+    border-radius: 10px;
+    border: none;
+}
+.search button{
+    width: 50px;
+    height: 50px;
+    border: none;
+    cursor: pointer;
+    background: rgb(252, 252, 252);
+    border-radius: 50%; 
+}
+.search button img{
+    width: 16px;
+}
+.wheather-con{
+    text-align: center;
+    display: none;
+}
+.wheather-con img{
+    width: 150px;
+    height: 150px;
+}
+.wheather-details{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 20px;
+    margin-top: 50px;
+    color: #fff;
+}
+.wheather-con h1{
+    color: #fff;
+    font-weight: 550;
+}
+.col{
+    display: flex;
+    align-items: center;
+    text-align: left;
+}
+.col img{
+    width: 40px;
+    height: 40px;
+    margin-right: 10px;
+}
+#humidity, #wind{
+    font-size: 28px;
+    margin-bottom: 10px;
+    margin-top: -6px;
+}
+.error{
+    text-align: center;
+    margin-top: 50px;
+    display: none;
+}
+.error img{
+    width: 200px;
+    height: 200px;
+}
+.error h2{
+    color: white;
+}
